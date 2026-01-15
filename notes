@@ -1,0 +1,42 @@
+import images, next.js image type
+
+<!-- ANSWER -->
+
+<!-- import image are image object , with type object
+how to write types globally
+diff between interface and types
+{
+  src: '/_next/static/media/next.e6e169c0.svg',
+  width: 394,
+  height: 80,
+  blurWidth: 0,
+  blurHeight: 0
+} -->
+
+how to hide route in app folder
+
+<!-- ANSWER  -->
+<!-- no built-in way but we can use dynamic routing in layout component and based on the current pathname we can block routing,
+or we can add '#' prefix in the page.tsx it won't be acessible in the app directory -->
+
+always keep declaration on top,
+keep the css in the layout file if repeating the same in all components
+
+make dates in india format , and add some icons
+add active link highlight
+
+always move coding logical things to the top so that modifing it can be easier for future, and always use another variables for rendering data in to the ui return functions
+
+use string literals where the posibility is that it can be chnaged in future or require frequent changes so use a variable and declare at the top of the code file and use ` ` , to use the variable
+
+<!-- TODO -->
+
+now modify the code to dynamic category routing , remove all the category pages , use global category component and and render the data init
+
+always add fallbacks to handle edge cases
+
+<!--todo -->
+
+implement container
+fix proper spacing
+change logo
